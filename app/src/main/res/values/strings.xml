@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppU2 Contactos</string>
+
+    <string name="splash_title">AppU2 Contactos</string>
+    <string name="splash_subtitle">Gestión con SQLite</string>
+    <string name="splash_author">Jeremy Iván Pedraza Hernández</string>
+
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="login_subtitle">Ingresa tus credenciales</string>
+    <string name="login_email_hint">Correo electrónico</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button">Ingresar</string>
+    <string name="login_no_account">¿No tienes cuenta? </string>
+    <string name="login_register_link">Regístrate aquí</string>
+
+    <string name="register_title">Crear Cuenta</string>
+    <string name="register_subtitle">Completa tus datos</string>
+    <string name="register_name_hint">Nombre completo</string>
+    <string name="register_email_hint">Correo electrónico</string>
+    <string name="register_password_hint">Contraseña</string>
+    <string name="register_password_confirm_hint">Confirmar contraseña</string>
+    <string name="register_button">Registrarme</string>
+    <string name="register_have_account">¿Ya tienes cuenta? </string>
+    <string name="register_login_link">Inicia sesión</string>
+
+    <!-- Menú de usuario -->
+    <string name="menu_default_user">Usuario</string>
+    <string name="menu_welcome">Hola, %1$s</string>
+    <string name="menu_welcome_default">Hola, Usuario</string>
+    <string name="menu_subtitle">Gestiona tus contactos</string>
+    <string name="menu_contacts_title">Mis contactos</string>
+    <string name="menu_empty">Aún no hay contactos. Pulsa «Agregar».</string>
+    <string name="menu_add">Agregar</string>
+    <string name="menu_logout">Cerrar sesión</string>
+    <string name="menu_delete_title">Eliminar contacto</string>
+    <string name="menu_delete_message">¿Deseas eliminar a %1$s?</string>
+
+    <!-- Formulario de contacto -->
+    <string name="contact_form_new_title">Nuevo contacto</string>
+    <string name="contact_form_edit_title">Editar contacto</string>
+    <string name="contact_name_label">Nombre</string>
+    <string name="contact_name_hint">Nombre del contacto</string>
+    <string name="contact_phone_label">Teléfono</string>
+    <string name="contact_phone_hint">Número de teléfono</string>
+    <string name="contact_email_label">Correo electrónico</string>
+    <string name="contact_email_hint">correo@ejemplo.com</string>
+    <string name="contact_save">Guardar</string>
+    <string name="contact_cancel">Cancelar</string>
+
+    <!-- Item de la lista -->
+    <string name="item_contacto_detalle">%1$s · %2$s</string>
+
+    <!-- Acciones -->
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <!-- Mensajes -->
+    <string name="msg_empty_fields">Por favor completa todos los campos</string>
+    <string name="msg_invalid_email">Correo electrónico inválido</string>
+    <string name="msg_password_short">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="msg_password_mismatch">Las contraseñas no coinciden</string>
+    <string name="msg_login_success">¡Bienvenido!</string>
+    <string name="msg_login_failed">Credenciales incorrectas</string>
+    <string name="msg_register_success">¡Registro exitoso!</string>
+    <string name="msg_register_error">No se pudo registrar el usuario</string>
+    <string name="msg_email_exists">Ese correo ya está registrado</string>
+    <string name="msg_contact_created">Contacto creado</string>
+    <string name="msg_contact_updated">Contacto actualizado</string>
+    <string name="msg_contact_deleted">Contacto eliminado</string>
+</resources>
